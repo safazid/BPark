@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="554.0" prefWidth="503.0" style="-fx-background-color: #f4f4f4;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.15" fx:controller="guiserver.ServerUIController">
+    <children>
+        <VBox alignment="CENTER" spacing="15" style="-fx-background-color: white; -fx-padding: 20; -fx-border-color: #cccccc; -fx-border-radius: 10; -fx-background-radius: 10;" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="30.0">
+
+            <Label style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2b5797;" text="🖥️ BPARK Server Control" />
+
+            <HBox alignment="CENTER" spacing="10">
+                <Label text="Port:" />
+                <TextField fx:id="txtPort" prefWidth="200" promptText="Enter port" />
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="15">
+                <Button fx:id="btnStart" onAction="#startServer" style="-fx-background-color: #2b5797; -fx-text-fill: white; -fx-pref-width: 120;" text="Start Server" />
+                <Button fx:id="btnStop" onAction="#stopServer" style="-fx-background-color: #c0392b; -fx-text-fill: white; -fx-pref-width: 120;" text="Stop Server" />
+            </HBox>
+
+            <Label fx:id="lblStatus" style="-fx-text-fill: #333333;" text="Status: Not running" />
+
+            <Label style="-fx-font-weight: bold;" text="🧑‍💻 Client Info:" />
+            <TextArea fx:id="txtClientInfo" editable="false" prefHeight="80" prefWidth="350" wrapText="true" />
+
+            <Label style="-fx-font-weight: bold;" text="📝 Server Log:" />
+            <TextArea fx:id="txtLog" editable="false" prefHeight="100" prefWidth="350" wrapText="true" />
+
+        </VBox>
+    </children>
+</AnchorPane>
