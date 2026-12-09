@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="518.0" prefWidth="735.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ActiveReservationsController">
+
+    <children>
+        <!-- Background image -->
+        <ImageView fitHeight="518.0" fitWidth="735.0" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png" />
+            </image>
+        </ImageView>
+
+        <!-- Foreground panel -->
+        <VBox alignment="CENTER" layoutY="-4.0" prefHeight="527.0" prefWidth="735.0" spacing="15" style="-fx-background-color: #3b537a;                      -fx-background-radius: 12;                      -fx-padding: 25;                      -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);" AnchorPane.bottomAnchor="-5.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="-4.0">
+
+            <Label style="-fx-font-size: 22px;                           -fx-text-fill: white;                           -fx-font-weight: bold;" text="📋 Active Reservations" />
+
+            <TableView fx:id="reservationTable" prefWidth="650" style="-fx-background-color: white;                               -fx-background-radius: 8;">
+                <columns>
+                    <TableColumn fx:id="subscriberCol" prefWidth="160" text="Subscriber Name" />
+                    <TableColumn fx:id="codeCol" prefWidth="100" text="ResCode" />
+                    <TableColumn fx:id="dateCol" prefWidth="120" text="Entry Time" />
+                    <TableColumn fx:id="statusCol" prefWidth="90" text="Status" />
+                    <TableColumn fx:id="endTimeCol" prefWidth="120" text="End Time" />
+                    <TableColumn fx:id="extensionCol" prefWidth="60" text="Ext?" />
+                    <TableColumn fx:id="durationCol" prefWidth="80" text="Duration (min)" />
+                </columns>
+            </TableView>
+
+            <Button onAction="#handleBack" style="-fx-background-color: #d35400;                            -fx-text-fill: white;                            -fx-background-radius: 6;                            -fx-font-weight: bold;                            -fx-pref-width: 120;" text="Back" />
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="580.0" prefWidth="900.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.ParkingEventsController">
+
+    <children>
+        <!-- خلفية -->
+        <ImageView fitWidth="900.0" fitHeight="580.0"
+                   preserveRatio="false"
+                   AnchorPane.topAnchor="0.0"
+                   AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png" />
+            </image>
+        </ImageView>
+
+        <!-- اللوحة الأمامية -->
+        <VBox alignment="CENTER" spacing="15"
+              layoutX="30" layoutY="20"
+              prefWidth="840"
+              AnchorPane.leftAnchor="30.0"
+              AnchorPane.rightAnchor="30.0"
+              AnchorPane.topAnchor="20.0"
+              AnchorPane.bottomAnchor="20.0"
+              style="-fx-background-color: #3b537a;
+                     -fx-background-radius: 12;
+                     -fx-padding: 30;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);">
+
+            <Label text="📋 Parking Events Log"
+                   style="-fx-font-size: 22px;
+                          -fx-text-fill: white;
+                          -fx-font-weight: bold;" />
+
+            <TableView fx:id="eventTable" prefWidth="780" prefHeight="400"
+                       style="-fx-background-radius: 8; -fx-background-color: white;">
+                <columns>
+                    <TableColumn fx:id="colEventId" prefWidth="80" text="Event ID" />
+                    <TableColumn fx:id="colCode" prefWidth="100" text="Parking Code" />
+                    <TableColumn fx:id="colSub" prefWidth="120" text="Subscriber Code" />
+                    <TableColumn fx:id="colSpot" prefWidth="80" text="Spot ID" />
+                    <TableColumn fx:id="colType" prefWidth="100" text="Type" />
+                    <TableColumn fx:id="colStart" prefWidth="140" text="Start Time" />
+                    <TableColumn fx:id="colEnd" prefWidth="140" text="End Time" />
+                    <TableColumn fx:id="colEvent" prefWidth="140" text="Event Time" />
+                    <TableColumn fx:id="colNotes" prefWidth="200" text="Notes" />
+                </columns>
+            </TableView>
+
+            <Button text="🔙 Back" onAction="#handleBack"
+                    style="-fx-background-color: #d35400;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 6;
+                           -fx-font-weight: bold;
+                           -fx-pref-width: 120;" />
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="500.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ExtendParkingController">
+
+    <children>
+        <!-- Background Image -->
+        <ImageView fitHeight="500.0" fitWidth="400.0" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png" />
+            </image>
+        </ImageView>
+
+        <!-- Styled Panel -->
+        <VBox alignment="CENTER" layoutX="-5.0" layoutY="-2.0" prefHeight="506.0" prefWidth="406.0" spacing="15" style="-fx-background-color: #3b537a;                      -fx-background-radius: 12;                      -fx-padding: 30;                      -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);" AnchorPane.bottomAnchor="-4.0" AnchorPane.leftAnchor="-5.0" AnchorPane.rightAnchor="-1.0" AnchorPane.topAnchor="-2.0">
+
+            <Label style="-fx-font-size: 20px;                           -fx-font-weight: bold;                           -fx-text-fill: white;" text="⏳ Extend Parking" />
+
+            <TextField fx:id="parkingCodeField" promptText="Parking Code" style="-fx-pref-width: 250;                               -fx-background-radius: 6;                               -fx-padding: 8;" />
+
+            <ComboBox fx:id="hoursComboBox" promptText="Hours (0-4)" style="-fx-pref-width: 250;                              -fx-background-radius: 6;" />
+
+            <ComboBox fx:id="minutesComboBox" promptText="Minutes" style="-fx-pref-width: 250;                              -fx-background-radius: 6;" />
+
+            <Button onAction="#handleExtend" style="-fx-background-color: #1b2a3d;                            -fx-text-fill: white;                            -fx-font-weight: bold;                            -fx-background-radius: 6;                            -fx-pref-width: 200;" text="Extend" />
+ 
+            <Label fx:id="resultLabel" style="-fx-text-fill: #2ecc71;" />
+       
+            <Button onAction="#handleBack" style="-fx-background-color: #d35400;                            -fx-text-fill: white;                            -fx-background-radius: 6;                            -fx-font-weight: bold;                            -fx-pref-width: 200;" text="Back" />
+        </VBox>
+    </children>
+</AnchorPane>

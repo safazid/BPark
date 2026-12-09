@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.TextFlow?>
+
+<AnchorPane prefHeight="300" prefWidth="400" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.DeliverBySubscriptionController">
+    <children>
+        <ImageView fitHeight="300.0" fitWidth="400.0" preserveRatio="false"
+                   AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png"/>
+            </image>
+        </ImageView>
+
+        <VBox alignment="CENTER" spacing="15" prefHeight="300.0" prefWidth="400.0"
+              style="-fx-background-color: #3b537a; -fx-background-radius: 12;
+                     -fx-padding: 30; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);"
+              AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+
+            <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: white;" text="⏰ Select Parking Duration"/>
+
+            <HBox alignment="CENTER" spacing="15">
+                <Label style="-fx-text-fill: white; -fx-font-size: 14;" text="Hours:"/>
+                <ComboBox fx:id="hoursBox" prefWidth="80"/>
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="15">
+                <Label style="-fx-text-fill: white; -fx-font-size: 14;" text="Minutes:"/>
+                <ComboBox fx:id="minutesBox" prefWidth="80"/>
+            </HBox>
+
+            <Label fx:id="errorLabel"
+                   style="-fx-text-fill: red; -fx-font-size: 12px;"
+                   wrapText="true"/>
+
+            <Button onAction="#handleSubmit"
+                    text="Confirm"
+                    style="-fx-background-color: #1b2a3d; -fx-text-fill: white;
+                           -fx-font-weight: bold; -fx-background-radius: 6;
+                           -fx-pref-width: 160;"/>
+
+
+            <TextFlow fx:id="resultTextFlow"
+                      maxWidth="300"
+                      textAlignment="CENTER"
+                      style="-fx-padding: 5;" />
+
+            <ProgressBar fx:id="progressBar" prefWidth="200.0" visible="false"/>
+            <Label fx:id="simulationLabel"
+                   visible="false"
+                   style="-fx-text-fill: yellow; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+        </VBox>
+    </children>
+</AnchorPane>

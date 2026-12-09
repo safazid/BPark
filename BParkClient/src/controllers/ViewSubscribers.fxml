@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="580.0" prefWidth="732.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.ViewSubscribersController">
+
+    <children>
+        <!-- Background Image -->
+        <ImageView fitWidth="732.0" fitHeight="580.0"
+                   preserveRatio="false"
+                   AnchorPane.topAnchor="0.0"
+                   AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png" />
+            </image>
+        </ImageView>
+
+        <!-- Foreground Panel -->
+        <VBox alignment="CENTER" spacing="15"
+              layoutX="50" layoutY="20"
+              prefWidth="632"
+              AnchorPane.leftAnchor="50.0"
+              AnchorPane.rightAnchor="50.0"
+              AnchorPane.topAnchor="20.0"
+              AnchorPane.bottomAnchor="20.0"
+              style="-fx-background-color: #3b537a;
+                     -fx-background-radius: 12;
+                     -fx-padding: 30;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);">
+
+            <Label text="👥 All Subscribers"
+                   style="-fx-font-size: 22px;
+                          -fx-text-fill: white;
+                          -fx-font-weight: bold;" />
+
+            <TableView fx:id="subscriberTable" prefWidth="600"
+                       style="-fx-background-radius: 8; -fx-background-color: white;">
+                <columns>
+                    <TableColumn fx:id="codeCol" prefWidth="100" text="Code" />
+                    <TableColumn fx:id="nameCol" prefWidth="200" text="Full Name" />
+                    <TableColumn fx:id="phoneCol" prefWidth="150" text="Phone" />
+                    <TableColumn fx:id="emailCol" prefWidth="150" text="Email" />
+                </columns>
+            </TableView>
+
+            <Button text="Back" onAction="#handleBack"
+                    style="-fx-background-color: #d35400;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 6;
+                           -fx-font-weight: bold;
+                           -fx-pref-width: 120;" />
+        </VBox>
+    </children>
+</AnchorPane>

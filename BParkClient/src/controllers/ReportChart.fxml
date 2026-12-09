@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.ReportChartController" prefWidth="777" prefHeight="527">
+
+    <VBox layoutX="20" layoutY="20" spacing="15" prefWidth="740" prefHeight="500" styleClass="box-white">
+        <Label text="📊 Report Chart" styleClass="title-label"/>
+        
+
+        <AnchorPane fx:id="chartPane"
+                    prefHeight="440" prefWidth="700"
+                    AnchorPane.topAnchor="60.0"
+                    AnchorPane.leftAnchor="20.0"
+                    AnchorPane.rightAnchor="20.0"
+                    AnchorPane.bottomAnchor="20.0"/>
+    </VBox>
+
+</AnchorPane>

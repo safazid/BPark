@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="400.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.ReservationController">
+
+    <children>
+        <!-- background -->
+        <ImageView fitWidth="400.0" fitHeight="500.0"
+                   preserveRatio="false"
+                   AnchorPane.topAnchor="0.0"
+                   AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0"
+                   AnchorPane.rightAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png" />
+            </image>
+        </ImageView>
+
+        <!-- box -->
+        <VBox alignment="CENTER" spacing="15"
+              AnchorPane.leftAnchor="40.0"
+              AnchorPane.rightAnchor="40.0"
+              AnchorPane.topAnchor="30.0"
+              AnchorPane.bottomAnchor="30.0"
+              style="-fx-background-color: #3b537a;
+                     -fx-background-radius: 12;
+                     -fx-padding: 30;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);">
+
+            <Label text="🅿 Reserve Parking"
+                   style="-fx-font-size: 20px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: white;" />
+
+            <DatePicker fx:id="reservationDate"
+                        promptText="Select Date"
+                        style="-fx-pref-width: 250;
+                               -fx-background-radius: 6;" />
+
+            <ComboBox fx:id="hourComboBox" promptText="Start Hour"
+                      style="-fx-pref-width: 250;
+                             -fx-background-radius: 6;" />
+
+            <ComboBox fx:id="minuteComboBox" promptText="Start Minutes"
+                      style="-fx-pref-width: 250;
+                             -fx-background-radius: 6;" />
+
+            <ComboBox fx:id="durationHoursComboBox" promptText="Duration (Hours)"
+                      style="-fx-pref-width: 250;
+                             -fx-background-radius: 6;" />
+
+            <ComboBox fx:id="durationMinutesComboBox" promptText="Duration (Minutes)"
+                      style="-fx-pref-width: 250;
+                             -fx-background-radius: 6;" />
+
+            <Button text="Reserve" onAction="#handleReservation"
+                    style="-fx-background-color: #1b2a3d;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 6;
+                           -fx-font-weight: bold;
+                           -fx-pref-width: 200;" />
+  
+            <Label fx:id="resultLabel"
+                   style="-fx-text-fill: #2ecc71;" />
+
+            <Button text="Back" onAction="#handleBack"
+                    style="-fx-background-color: #d35400;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 6;
+                           -fx-font-weight: bold;
+                           -fx-pref-width: 200;" />
+        </VBox>
+    </children>
+</AnchorPane>

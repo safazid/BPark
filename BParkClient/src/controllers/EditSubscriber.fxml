@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="500.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.EditSubscriberController">
+
+    <children>
+        <!-- Background image -->
+        <ImageView fitHeight="500.0" fitWidth="400.0" preserveRatio="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png" />
+            </image>
+        </ImageView>
+
+        <!-- Panel -->
+        <VBox alignment="CENTER" layoutX="-4.0" layoutY="-5.0" prefHeight="506.0" prefWidth="410.0" spacing="15" style="-fx-background-color: #3b537a;                      -fx-background-radius: 12;                      -fx-padding: 30;                      -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);" AnchorPane.bottomAnchor="-1.0" AnchorPane.leftAnchor="-4.0" AnchorPane.rightAnchor="-6.0" AnchorPane.topAnchor="-5.0">
+
+            <Label style="-fx-font-size: 20px;                           -fx-font-weight: bold;                           -fx-text-fill: white;" text="✏️ Edit Subscriber Details" />
+
+        <!-- Username (disabled) -->
+           <TextField fx:id="usernameField" promptText="Username" editable="false"
+           style="-fx-pref-width: 250; -fx-background-radius: 6; -fx-padding: 8; -fx-opacity: 0.7;" />
+
+            <!-- Subscriber Code (disabled) -->
+          <TextField fx:id="codeField" promptText="Subscriber Code" editable="false"
+           style="-fx-pref-width: 250; -fx-background-radius: 6; -fx-padding: 8; -fx-opacity: 0.7;" />
+           
+           <TextField fx:id="currentPhoneField" editable="false" promptText="Current Phone"
+           style="-fx-opacity: 0.7; -fx-background-radius: 6;" />
+           
+           <TextField fx:id="currentEmailField" editable="false" promptText="Current Email"
+           style="-fx-opacity: 0.7; -fx-background-radius: 6;" />
+
+            <TextField fx:id="phoneField" promptText="New Phone Number" style="-fx-pref-width: 250;                               -fx-background-radius: 6;                               -fx-padding: 8;" />
+
+            <TextField fx:id="emailField" promptText="New Email Address" style="-fx-pref-width: 250;                               -fx-background-radius: 6;                               -fx-padding: 8;" />
+
+            <Button onAction="#handleUpdate" style="-fx-background-color: #1b2a3d;                            -fx-text-fill: white;                            -fx-font-weight: bold;                            -fx-background-radius: 6;                            -fx-pref-width: 200;" text="Update" />
+
+            <Label fx:id="resultLabel" style="-fx-text-fill: #2ecc71;" />
+
+            <Button onAction="#handleBack" style="-fx-background-color: #d35400;                            -fx-text-fill: white;                            -fx-font-weight: bold;                            -fx-background-radius: 6;                            -fx-pref-width: 200;" text="Back" />
+        </VBox>
+    </children>
+</AnchorPane>

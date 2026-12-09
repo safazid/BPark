@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="403.0" prefWidth="450.0" style="-fx-background-image: url('/images/innerbackground.png');                    -fx-background-size: 100% 100%;                    -fx-background-repeat: no-repeat;                    -fx-background-position: center center;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.AttendantHomeController">
+
+    <children>
+        <StackPane layoutX="40" layoutY="40" prefHeight="322.0" prefWidth="366.0">
+
+
+            <Region style="-fx-background-color: rgba(0, 0, 0, 0.65);                            -fx-background-radius: 15;" StackPane.alignment="CENTER" />
+
+
+            <VBox alignment="CENTER" maxHeight="240" maxWidth="320" spacing="15" style="-fx-padding: 20;">
+                
+                <Label style="-fx-font-size: 22px;                               -fx-text-fill: white;                               -fx-font-weight: bold;" text="🧑‍💼 Attendant Home" />
+
+                <Button onAction="#goToRegister" style="-fx-background-color: #2980b9;                                -fx-text-fill: white;                                -fx-font-size: 14px;                                -fx-background-radius: 8;                                -fx-cursor: hand;" text="➕ Register New Subscriber" />
+
+                <Button onAction="#goToViewSubscribers" style="-fx-background-color: #27ae60;                                -fx-text-fill: white;                                -fx-font-size: 14px;                                -fx-background-radius: 8;                                -fx-cursor: hand;" text="👥 View All Subscribers" />
+
+                <Button onAction="#goToActiveReservations" style="-fx-background-color: #f39c12;                                -fx-text-fill: white;                                -fx-font-size: 14px;                                -fx-background-radius: 8;                                -fx-cursor: hand;" text="📅 View Active Reservations" />
+
+               <Button onAction="#goToParkingEvents" style="-fx-background-color: #9b59b6;                               -fx-text-fill: white;                                 -fx-font-size: 14px;                               -fx-background-radius: 8;                                -fx-cursor: hand;" text="📋 View Parking Events" />
+                               
+                <Button onAction="#handleLogout" style="-fx-background-color: #c0392b;                                -fx-text-fill: white;                                -fx-font-size: 14px;                                -fx-background-radius: 8;" text="🚪 Logout" />
+                               
+                               
+            </VBox>
+        </StackPane>
+    </children>
+</AnchorPane>

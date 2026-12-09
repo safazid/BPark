@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="380.0"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.RetrieveVehicleController">
+
+    <children>
+        <ImageView fitHeight="400.0" fitWidth="380.0" preserveRatio="false"
+                   AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <image>
+                <Image url="@../images/innerbackground.png" />
+            </image>
+        </ImageView>
+
+        <VBox alignment="CENTER" spacing="12"
+              AnchorPane.topAnchor="30.0" AnchorPane.bottomAnchor="30.0"
+              AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0"
+              style="-fx-background-color: #3b537a;
+                     -fx-background-radius: 12;
+                     -fx-padding: 20;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.2, 0, 4);">
+
+            <Label text="🚘 Retrieve Vehicle"
+                   style="-fx-font-size: 20px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: white;" />
+
+            <TextField fx:id="parkingCodeField" promptText="Enter Parking Code"
+                       style="-fx-pref-width: 250;
+                              -fx-background-radius: 6;
+                              -fx-padding: 8;" />
+
+            <Button text="Retrieve" onAction="#handleRetrieve"
+                    style="-fx-background-color: #1b2a3d;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 6;
+                           -fx-pref-width: 200;" />
+
+            <TextField fx:id="minutesField" promptText="Enter minutes (e.g. 60)"
+                       style="-fx-pref-width: 250;
+                              -fx-background-radius: 6;
+                              -fx-padding: 8;" />
+
+            <Button text="Extend Parking" onAction="#handleExtend"
+                    style="-fx-background-color: #f39c12;
+                           -fx-text-fill: white;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 6;
+                           -fx-pref-width: 200;" />
+
+            <ProgressBar fx:id="progressBar" prefWidth="200.0" visible="false" />
+
+            <Button text="Resend Code" onAction="#handleSendMail"
+                    style="-fx-background-color: #1b2a3d;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 6;
+                           -fx-pref-width: 200;" />
+
+            <Button text="SendFakeSMS" onAction="#handlefakesms"
+                    style="-fx-background-color: #1b2a3d;
+                           -fx-text-fill: white;
+                           -fx-background-radius: 6;
+                           -fx-pref-width: 200;" />
+
+            <Label fx:id="simulationLabel"
+                   style="-fx-text-fill: yellow;
+                          -fx-font-size: 14px;
+                          -fx-font-weight: bold;" />
+
+            <Label fx:id="resultLabel"
+                   style="-fx-text-fill: #2ecc71;" />
+
+            <Button text="Back" onAction="#handleBack"
+                    style="-fx-background-color: #c0392b;
+                           -fx-text-fill: white;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 6;
+                           -fx-pref-width: 200;" />
+        </VBox>
+    </children>
+</AnchorPane>
